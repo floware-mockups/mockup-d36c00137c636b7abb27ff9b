@@ -1,0 +1,176 @@
+{
+  "title": "Inventario degli arredi scolastici",
+  "description": "Catalogo degli arredi della scuola immaginaria Nubi, con quantità, stato di conservazione e dettagli per aula.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-arredi",
+      "title": "Catalogo arredi",
+      "description": "Esplora gli arredi per categoria, aula e condizioni.",
+      "metrics": [
+        {
+          "label": "Categorie presenti",
+          "value": "4"
+        },
+        {
+          "label": "Aule censite",
+          "value": "6"
+        },
+        {
+          "label": "Arredi da verificare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "AR-101",
+          "Banchi",
+          "Aula Lumo",
+          "18",
+          "Buono"
+        ],
+        [
+          "AR-102",
+          "Sedie",
+          "Aula Lumo",
+          "20",
+          "Buono"
+        ],
+        [
+          "AR-103",
+          "Lavagne",
+          "Aula Vela",
+          "1",
+          "Da verificare"
+        ],
+        [
+          "AR-104",
+          "Armadi",
+          "Aula Vela",
+          "2",
+          "Discreto"
+        ],
+        [
+          "AR-105",
+          "Banchi",
+          "Aula Nubi",
+          "16",
+          "Discreto"
+        ],
+        [
+          "AR-106",
+          "Sedie",
+          "Aula Nubi",
+          "18",
+          "Da verificare"
+        ],
+        [
+          "AR-107",
+          "Scaffali",
+          "Aula Timo",
+          "3",
+          "Buono"
+        ],
+        [
+          "AR-108",
+          "Tavoli",
+          "Aula Rugiada",
+          "4",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "aule",
+      "title": "Arredi per aula",
+      "description": "Consulta le dotazioni inventariate nelle diverse aule della scuola Nubi.",
+      "metrics": [
+        {
+          "label": "Aule elencate",
+          "value": "6"
+        },
+        {
+          "label": "Aule con arredi da verificare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Aula",
+        "Categoria",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Aula Lumo",
+          "Banchi",
+          "18",
+          "Buono"
+        ],
+        [
+          "Aula Lumo",
+          "Sedie",
+          "20",
+          "Buono"
+        ],
+        [
+          "Aula Vela",
+          "Lavagne",
+          "1",
+          "Da verificare"
+        ],
+        [
+          "Aula Vela",
+          "Armadi",
+          "2",
+          "Discreto"
+        ],
+        [
+          "Aula Nubi",
+          "Banchi",
+          "16",
+          "Discreto"
+        ],
+        [
+          "Aula Nubi",
+          "Sedie",
+          "18",
+          "Da verificare"
+        ],
+        [
+          "Aula Timo",
+          "Scaffali",
+          "3",
+          "Buono"
+        ],
+        [
+          "Aula Rugiada",
+          "Tavoli",
+          "4",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Aula",
+        "Categoria",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
